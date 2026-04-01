@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>QuizMaster | Modern JavaScript Quiz</title>  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+<section class="formwrapper section" id="formSection">
+    <h2>Student verification</h2>
+    <div class="input-group">
+        <input type="text" id="inp_name" placeholder="Full name" autocomplete="off">
+        <input type="email" id="inp_email" placeholder="Email address" autocomplete="off">
+        <input type="text" id="inp_roll" placeholder="Roll number" autocomplete="off">
+        <input type="text" id="inp_inst" placeholder="Institute / University" autocomplete="off">
+    </div>
+    <button id="submitBtn">Continue to quiz</button>
+</section>
+
+ 
+<section class="start section" id="startScreen">
+    <h2>Ready to challenge yourself?</h2>
+    <p><strong>Name</strong> <span id="para-name"></span></p>
+    <p><strong>Email</strong> <span id="para-email"></span></p>
+    <p><strong>Roll number</strong> <span id="para-roll"></span></p>
+    <button id="beginQuizBtn">Start quiz</button>
+</section>
+
+ 
+<section class="quizbody section" id="quizBody">
+    <div class="quiz-header">
+        <h2>Question <span class="numb">1</span> / <span class="ttlq">10</span></h2>
+        <p id="ques"></p>
+    </div>
+    <ul id="opt">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+    <button class="btn3" id="nextQuestionBtn">Next question</button>
+</section>
+ 
+<section class="result section" id="resultSection">
+    <h2>Your performance</h2>
+    <div class="details">
+        <p>Name <span id="res-name"></span></p>
+        <p>Email <span id="res-email"></span></p>
+        <p>Roll number <span id="res-roll"></span></p>
+        <p>Institute <span id="res-inst"></span></p>
+    </div>
+    <div class="stats">
+        <p>Total questions <span id="ttl"></span></p>
+        <p>Correct answers <span id="ra"></span></p>
+        <p>Wrong answers <span id="wa"></span></p>
+        <p>Percentage <span id="perc"></span></p>
+        <p class="define" id="defineMsg"></p>
+    </div>
+    <div class="progress">
+        <div class="circular-progress" id="circleProgress">
+            <span class="prgress-value" id="progressPercent">0%</span>
+        </div>
+    </div>
+    <button id="restartQuizBtn" class="restart-btn">Restart quiz</button>
+</section>
+
+<script src="app.js">
+    
+  
+</script>
+</body>
+</html>
